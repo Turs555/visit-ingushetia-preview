@@ -1,4 +1,4 @@
-const CACHE_NAME = 'visit-index-OUAy06ap';
+const CACHE_NAME = 'visit-index-BxA6sZ29';
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
